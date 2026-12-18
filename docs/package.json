@@ -1,0 +1,16 @@
+{
+  "name": "cg-notes-docs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev --host",
+    "build": "vitepress build && node scripts/publish-site.mjs"
+  },
+  "devDependencies": {
+    "@yushukeji/markdown-it-markmap": "latest",
+    "markdown-it-mathjax3": "^4.3.2",
+    "markdown-it-tree": "^0.1.1",
+    "vitepress": "^1.6.3"
+  }
+}

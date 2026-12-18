@@ -1,0 +1,6 @@
+/* 站点级样式覆盖（markdown-it-tree 的基础样式已在 theme/index.js 引入） */
+:root {
+  --vp-c-brand-1: #257de0;
+  --vp-c-brand-2: #1b64be;
+  --vp-c-brand-3: #257de0;
+}
