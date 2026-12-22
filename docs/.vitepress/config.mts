@@ -21,32 +21,28 @@ export default defineConfig({
           items: [
             {
               text: "Code Editor",
-              link: "/notes/cpp/code-editor",
+              link: "/notes/cpp/editor",
             },
             { text: "Compiler", link: "/notes/cpp/compiler" },
             {
               text: "Grammar",
               items: [
                 { text: "Data", link: "/notes/cpp/data" },
+                {
+                  text: "Math",
+                  link: "/notes/cpp/math/",
+                  items: [
+                    { text: "Scalar", link: "/notes/cpp/math/scalar" },
+                    { text: "Vector", link: "/notes/cpp/math/vector" },
+                    { text: "Matrix", link: "/notes/cpp/math/matrix" },
+                  ],
+                },
                 { text: "Logic", link: "/notes/cpp/logic" },
-                { text: "OOP", link: "/notes/002-cpp/coding/oop" },
-                { text: "Module", link: "/notes/002-cpp/coding/module" },
+                { text: "OOP", link: "/notes/cpp/oop" },
+                { text: "Module", link: "/notes/cpp/module" },
               ],
             },
-            { text: "CMake", link: "/notes/002-cpp/build/cmake" },
-            // {
-            //   text: "项目构建",
-            //   items: [
-            //     { text: "vcpkg 依赖库管理工具", link: "/notes/002-cpp/build/vcpkg" },
-            //   ],
-            // },
-          ],
-        },
-        {
-          text: "Math",
-          items: [
-            { text: "Math", link: "/notes/math/" },
-            { text: "GLM", link: "/notes/math/glm" },
+            { text: "CMake", link: "/notes/cpp/cmake" },
           ],
         },
       ],

@@ -72,7 +72,7 @@ onMounted(async () => {
   overflow: hidden;
   border: 1px solid var(--vp-c-divider);
   border-radius: 12px;
-  background: #1c2231;
+  background: #ffffff;
 }
 
 .roadmap-gitgraph__loading {

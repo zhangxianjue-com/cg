@@ -1,0 +1,15 @@
+{
+  "configurations": [
+    {
+      "name": "Win32",
+      "includePath": ["${workspaceFolder}/**", "${workspaceFolder}/build/_deps/glm-src"],
+      "defines": ["_UNICODE", "UNICODE"],
+      "windowsSdkVersion": "10.0.26100.0",
+      "compilerPath": "D:/Apps/VS/App/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe",
+      "cStandard": "c17",
+      "cppStandard": "c++20",
+      "intelliSenseMode": "windows-msvc-x64"
+    }
+  ],
+  "version": 4
+}
